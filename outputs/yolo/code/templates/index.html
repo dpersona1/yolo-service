@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>사진 속 대상 찾기 · YOLO26</title>
+<style>
+:root{--ink:#22302d;--soft:#5d6d69;--line:#d5deda;--accent:#0f6b5c}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f5;color:var(--ink);font:16px/1.6 "Malgun Gothic",sans-serif}
+main{max-width:1240px;margin:auto;padding:28px 20px 60px}h1{margin:0;font-size:28px}h2{font-size:18px;margin:0 0 8px}
+p{margin:4px 0;color:var(--soft)}.bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin:20px 0;padding:16px;background:#fff;border:1px solid var(--line);border-radius:10px}
+button{font:inherit;padding:8px 16px;border:1px solid var(--accent);border-radius:8px;background:#fff;color:var(--accent);cursor:pointer}
+button:hover{background:#e5f1ee}:focus-visible{outline:3px solid #e2a33b;outline-offset:2px}input[type=range]{width:200px;accent-color:var(--accent);vertical-align:middle}
+output{font-weight:700;display:inline-block;width:3em}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+img{width:100%;display:block;border-radius:8px}table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+th,td{text-align:left;padding:5px 6px;border-bottom:1px solid var(--line)}#status{min-height:1.6em;font-weight:700;color:var(--ink)}
+</style></head><body><main>
+<h1>사진 속 대상 찾기</h1>
+<p>YOLO26이 찾은 대상을 박스와 마스크로 보여 줘요. 사진은 이 컴퓨터에서만 처리하고 저장하지 않아요.</p>
+<div class="bar">
+<label>사진 고르기 <input type="file" id="file" accept="image/*"></label>
+<button data-sample="bus">버스 예제</button><button data-sample="cat">고양이 예제</button>
+<label>기준 점수 <input type="range" id="conf" min="0.05" max="0.95" step="0.05" value="0.25"> <output id="val">0.25</output></label>
+<button data-conf="0.25">0.25로 보기</button><button data-conf="0.50">0.50으로 보기</button>
+</div>
+<p id="status" role="status">사진을 고르거나 예제를 눌러 주세요.</p>
+<div class="grid" id="grid" hidden>
+<section><h2>원본</h2><img id="original" alt="입력한 원본 사진"></section>
+<section><h2>박스 (탐지)</h2><img id="detect" alt="박스가 그려진 사진"><table id="t-detect"></table></section>
+<section><h2>마스크 (분할)</h2><img id="segment" alt="마스크가 그려진 사진"><table id="t-segment"></table></section>
+</div></main>
+<script>
+const $=id=>document.getElementById(id);let source=null,turn=0;
+function table(el,rows,seg){el.replaceChildren();const add=(cells,tag)=>{const tr=el.insertRow();cells.forEach(c=>{const x=document.createElement(tag);x.textContent=c;tr.append(x)})};
+ add(seg?['대상','점수','박스 속 배경']:['대상','점수','박스 좌표'],'th');
+ rows.forEach(r=>add([r.class,r.score.toFixed(2),seg?r.background+'%':r.box_xyxy.map(Math.round).join(', ')],'td'));
+ if(!rows.length)add(['이 기준에서는 찾은 대상이 없어요','',''],'td')}
+async function run(){if(!source)return;const mine=++turn,f=new FormData();f.append('conf',$('conf').value);f.append(source.key,source.value);$('status').textContent='찾는 중이에요…';
+ try{const res=await fetch('/predict',{method:'POST',body:f}),d=await res.json();if(mine!==turn)return;
+ if(!res.ok){$('grid').hidden=true;$('status').textContent=d.error;return}
+ $('original').src=d.original;for(const t of['detect','segment']){$(t).src=d[t].image;table($('t-'+t),d[t].rows,t==='segment')}
+ $('grid').hidden=false;$('status').textContent=`기준 ${(+$('conf').value).toFixed(2)}: 박스 ${d.detect.rows.length}개, 마스크 ${d.segment.rows.length}개`}
+ catch{if(mine===turn)$('status').textContent='처리하지 못했어요. 서비스가 켜져 있는지 확인해 주세요.'}}
+$('file').onchange=e=>{if(e.target.files[0]){source={key:'photo',value:e.target.files[0]};run()}};
+document.querySelectorAll('[data-sample]').forEach(b=>b.onclick=()=>{$('file').value='';source={key:'sample',value:b.dataset.sample};run()});
+$('conf').oninput=()=>$('val').textContent=(+$('conf').value).toFixed(2);$('conf').onchange=run;
+document.querySelectorAll('[data-conf]').forEach(b=>b.onclick=()=>{$('conf').value=b.dataset.conf;$('conf').oninput();run()});
+// 주소로 바로 열기: /?sample=bus&conf=0.50
+const q=new URLSearchParams(location.search);if(q.get('conf')){$('conf').value=q.get('conf');$('conf').oninput()}
+if(q.get('sample')){source={key:'sample',value:q.get('sample')};run()}
+</script></body></html>

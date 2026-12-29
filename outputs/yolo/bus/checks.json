@@ -1,0 +1,26 @@
+[
+  {
+    "note": "오른쪽 사람의 손과 팔뚝이 사람 마스크에서 빠짐",
+    "region_xyxy": [
+      720,
+      540,
+      762,
+      625
+    ],
+    "mask_file": "masks/conf025_01_person.png",
+    "masked_percent_of_region": 10.1,
+    "image": "check_missed_hand.jpg"
+  },
+  {
+    "note": "두 사람 사이로 보이는 버스 앞 아래쪽이 버스 마스크에서 빠짐",
+    "region_xyxy": [
+      185,
+      540,
+      235,
+      690
+    ],
+    "mask_file": "masks/conf025_02_bus.png",
+    "masked_percent_of_region": 4.4,
+    "image": "check_missed_bus_front.jpg"
+  }
+]
