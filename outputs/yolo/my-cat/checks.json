@@ -1,38 +1,26 @@
 [
   {
-    "note": "고양이 몸 오른쪽의 꼬리로 보이는 흐린 털이 박스와 마스크에서 빠짐",
+    "note": "매트 앞쪽의 회색·흰색 고양이를 찾지 못함",
     "region_xyxy": [
-      566,
-      985,
-      604,
-      1085
+      785,
+      1410,
+      935,
+      1518
     ],
     "mask_file": "masks/conf025_00_cat.png",
     "masked_percent_of_region": 0.0,
-    "image": "check_missed_tail.jpg"
+    "image": "check_missed_gray_cat.jpg"
   },
   {
-    "note": "고양이 모양 나무 스크래처를 chair로 잘못 찾음",
+    "note": "매트 뒤쪽에 누운 고양이를 찾지 못함",
     "region_xyxy": [
-      577,
-      1120,
-      699,
-      1226
-    ],
-    "mask_file": "masks/conf025_05_chair.png",
-    "masked_percent_of_region": 64.8,
-    "image": "check_false_chair.jpg"
-  },
-  {
-    "note": "왼쪽 끝의 동물처럼 보이는 대상을 찾지 못함",
-    "region_xyxy": [
-      0,
-      1205,
-      70,
-      1325
+      1015,
+      1285,
+      1148,
+      1385
     ],
     "mask_file": "masks/conf025_00_cat.png",
     "masked_percent_of_region": 0.0,
-    "image": "check_missed_animal.jpg"
+    "image": "check_missed_back_cat.jpg"
   }
 ]
