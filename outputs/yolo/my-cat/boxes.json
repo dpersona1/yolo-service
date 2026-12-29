@@ -1,31 +1,53 @@
 {
   "input": "input/my-cat.jpg",
   "size_wh": [
-    1200,
-    1600
+    1036,
+    1353
   ],
   "detect": {
     "conf025": [
       {
         "id": 0,
         "class": "cat",
-        "score": 0.8391,
+        "score": 0.7555,
         "box_xyxy": [
-          132.5,
-          687.5,
-          648.2,
-          1545.6
+          264.7,
+          592.6,
+          467.7,
+          879.8
         ]
       },
       {
         "id": 1,
-        "class": "chair",
-        "score": 0.3735,
+        "class": "person",
+        "score": 0.4178,
         "box_xyxy": [
-          1095.6,
-          1069.6,
-          1198.5,
-          1219.1
+          620.2,
+          957.6,
+          801.6,
+          1230.8
+        ]
+      },
+      {
+        "id": 2,
+        "class": "bench",
+        "score": 0.4149,
+        "box_xyxy": [
+          868.8,
+          844.2,
+          1035.4,
+          969.2
+        ]
+      },
+      {
+        "id": 3,
+        "class": "person",
+        "score": 0.3917,
+        "box_xyxy": [
+          806.7,
+          1007.6,
+          1004.8,
+          1265.5
         ]
       }
     ],
@@ -33,170 +55,170 @@
       {
         "id": 0,
         "class": "cat",
-        "score": 0.8391,
+        "score": 0.7555,
         "box_xyxy": [
-          132.5,
-          687.5,
-          648.2,
-          1545.6
+          264.7,
+          592.6,
+          467.7,
+          879.8
         ]
       }
     ],
     "between_025_and_050": [
       {
         "id": 1,
-        "class": "chair",
-        "score": 0.3735,
+        "class": "person",
+        "score": 0.4178,
         "box_xyxy": [
-          1095.6,
-          1069.6,
-          1198.5,
-          1219.1
+          620.2,
+          957.6,
+          801.6,
+          1230.8
+        ]
+      },
+      {
+        "id": 2,
+        "class": "bench",
+        "score": 0.4149,
+        "box_xyxy": [
+          868.8,
+          844.2,
+          1035.4,
+          969.2
+        ]
+      },
+      {
+        "id": 3,
+        "class": "person",
+        "score": 0.3917,
+        "box_xyxy": [
+          806.7,
+          1007.6,
+          1004.8,
+          1265.5
         ]
       }
     ],
     "reference_only_005_to_025": [
       {
-        "id": 2,
-        "class": "dining table",
-        "score": 0.2047,
-        "box_xyxy": [
-          640.8,
-          1177.7,
-          815.1,
-          1305.4
-        ]
-      },
-      {
-        "id": 3,
-        "class": "potted plant",
-        "score": 0.1869,
-        "box_xyxy": [
-          0.5,
-          553.2,
-          90.8,
-          755.7
-        ]
-      },
-      {
         "id": 4,
         "class": "chair",
-        "score": 0.1379,
+        "score": 0.2437,
         "box_xyxy": [
-          1156.0,
-          1073.2,
-          1199.4,
-          1195.1
+          585.0,
+          827.3,
+          643.0,
+          926.1
         ]
       },
       {
         "id": 5,
-        "class": "vase",
-        "score": 0.1123,
+        "class": "person",
+        "score": 0.2243,
         "box_xyxy": [
-          119.6,
-          679.6,
-          171.0,
-          775.8
+          997.9,
+          965.1,
+          1035.0,
+          1065.7
         ]
       },
       {
         "id": 6,
-        "class": "couch",
-        "score": 0.095,
+        "class": "person",
+        "score": 0.2195,
         "box_xyxy": [
-          891.5,
-          1066.2,
-          1196.2,
-          1213.4
+          383.8,
+          1275.5,
+          537.2,
+          1352.8
         ]
       },
       {
         "id": 7,
         "class": "chair",
-        "score": 0.083,
+        "score": 0.1574,
         "box_xyxy": [
-          691.1,
-          1091.5,
-          821.9,
-          1305.4
+          723.5,
+          827.0,
+          799.3,
+          942.6
         ]
       },
       {
         "id": 8,
         "class": "dining table",
-        "score": 0.0804,
+        "score": 0.1051,
         "box_xyxy": [
-          95.4,
-          1272.8,
-          1200.0,
-          1598.3
+          0.0,
+          1104.8,
+          1036.0,
+          1353.0
         ]
       },
       {
         "id": 9,
-        "class": "potted plant",
-        "score": 0.0673,
+        "class": "bench",
+        "score": 0.0979,
         "box_xyxy": [
-          799.1,
-          311.0,
-          1146.3,
-          659.1
+          805.5,
+          927.5,
+          941.5,
+          1003.3
         ]
       },
       {
         "id": 10,
-        "class": "chair",
-        "score": 0.0649,
+        "class": "person",
+        "score": 0.0942,
         "box_xyxy": [
-          643.4,
-          1068.0,
-          704.8,
-          1196.8
+          92.4,
+          890.5,
+          154.9,
+          1015.9
         ]
       },
       {
         "id": 11,
-        "class": "bowl",
-        "score": 0.0613,
+        "class": "cup",
+        "score": 0.0633,
         "box_xyxy": [
-          997.7,
-          279.2,
-          1198.8,
-          476.5
+          166.9,
+          1079.3,
+          253.6,
+          1269.1
         ]
       },
       {
         "id": 12,
-        "class": "teddy bear",
-        "score": 0.0559,
+        "class": "dining table",
+        "score": 0.0621,
         "box_xyxy": [
-          1019.0,
-          1275.3,
-          1140.0,
-          1381.4
+          567.9,
+          919.2,
+          739.7,
+          1006.5
         ]
       },
       {
         "id": 13,
-        "class": "potted plant",
-        "score": 0.0554,
+        "class": "vase",
+        "score": 0.0597,
         "box_xyxy": [
-          0.5,
-          26.1,
-          165.9,
-          488.1
+          556.9,
+          115.2,
+          688.2,
+          299.5
         ]
       },
       {
         "id": 14,
-        "class": "potted plant",
-        "score": 0.0534,
+        "class": "vase",
+        "score": 0.0549,
         "box_xyxy": [
-          676.8,
-          414.2,
-          948.1,
-          702.5
+          167.7,
+          1076.0,
+          253.5,
+          1269.1
         ]
       }
     ]
@@ -205,180 +227,334 @@
     "conf025": [
       {
         "id": 0,
-        "class": "cat",
-        "score": 0.8324,
+        "class": "person",
+        "score": 0.6129,
         "box_xyxy": [
-          143.0,
-          699.0,
-          647.6,
-          1560.4
+          815.4,
+          997.0,
+          1035.2,
+          1268.1
         ],
-        "mask_file": "masks/conf025_00_cat.png",
-        "mask_pixels": 263984,
-        "background_in_box_percent": 39.3,
+        "mask_file": "masks/conf025_00_person.png",
+        "mask_pixels": 30499,
+        "background_in_box_percent": 49.0,
+        "reopened_mask_identical": true
+      },
+      {
+        "id": 1,
+        "class": "person",
+        "score": 0.5541,
+        "box_xyxy": [
+          621.4,
+          955.4,
+          797.9,
+          1167.7
+        ],
+        "mask_file": "masks/conf025_01_person.png",
+        "mask_pixels": 24974,
+        "background_in_box_percent": 33.8,
+        "reopened_mask_identical": true
+      },
+      {
+        "id": 2,
+        "class": "dog",
+        "score": 0.5493,
+        "box_xyxy": [
+          266.5,
+          594.5,
+          464.4,
+          886.7
+        ],
+        "mask_file": "masks/conf025_02_dog.png",
+        "mask_pixels": 43155,
+        "background_in_box_percent": 25.7,
+        "reopened_mask_identical": true
+      },
+      {
+        "id": 3,
+        "class": "bench",
+        "score": 0.4011,
+        "box_xyxy": [
+          877.5,
+          849.1,
+          1036.0,
+          978.5
+        ],
+        "mask_file": "masks/conf025_03_bench.png",
+        "mask_pixels": 14293,
+        "background_in_box_percent": 29.9,
+        "reopened_mask_identical": true
+      },
+      {
+        "id": 4,
+        "class": "person",
+        "score": 0.3526,
+        "box_xyxy": [
+          384.1,
+          1272.6,
+          537.8,
+          1352.2
+        ],
+        "mask_file": "masks/conf025_04_person.png",
+        "mask_pixels": 7910,
+        "background_in_box_percent": 36.2,
         "reopened_mask_identical": true
       }
     ],
     "conf050": [
       {
         "id": 0,
-        "class": "cat",
-        "score": 0.8324,
+        "class": "person",
+        "score": 0.6129,
         "box_xyxy": [
-          143.0,
-          699.0,
-          647.6,
-          1560.4
+          815.4,
+          997.0,
+          1035.2,
+          1268.1
         ],
-        "mask_file": "masks/conf050_00_cat.png",
-        "mask_pixels": 263984,
-        "background_in_box_percent": 39.3,
+        "mask_file": "masks/conf050_00_person.png",
+        "mask_pixels": 30499,
+        "background_in_box_percent": 49.0,
         "reopened_mask_identical": true
-      }
-    ],
-    "between_025_and_050": [],
-    "reference_only_005_to_025": [
+      },
       {
         "id": 1,
-        "class": "dining table",
-        "score": 0.2451,
+        "class": "person",
+        "score": 0.5541,
         "box_xyxy": [
-          880.3,
-          1069.2,
-          1113.6,
-          1220.7
-        ]
+          621.4,
+          955.4,
+          797.9,
+          1167.7
+        ],
+        "mask_file": "masks/conf050_01_person.png",
+        "mask_pixels": 24974,
+        "background_in_box_percent": 33.8,
+        "reopened_mask_identical": true
       },
       {
         "id": 2,
-        "class": "dining table",
-        "score": 0.1466,
+        "class": "dog",
+        "score": 0.5493,
         "box_xyxy": [
-          1094.3,
-          1072.1,
-          1199.5,
-          1219.1
-        ]
-      },
+          266.5,
+          594.5,
+          464.4,
+          886.7
+        ],
+        "mask_file": "masks/conf050_02_dog.png",
+        "mask_pixels": 43155,
+        "background_in_box_percent": 25.7,
+        "reopened_mask_identical": true
+      }
+    ],
+    "between_025_and_050": [
       {
         "id": 3,
-        "class": "chair",
-        "score": 0.1245,
+        "class": "bench",
+        "score": 0.4011,
         "box_xyxy": [
-          644.5,
-          1075.6,
-          707.3,
-          1197.6
-        ]
+          877.5,
+          849.1,
+          1036.0,
+          978.5
+        ],
+        "mask_file": "masks/conf025_03_bench.png",
+        "mask_pixels": 14293,
+        "background_in_box_percent": 29.9,
+        "reopened_mask_identical": true
       },
       {
         "id": 4,
-        "class": "dining table",
-        "score": 0.1109,
+        "class": "person",
+        "score": 0.3526,
         "box_xyxy": [
-          644.3,
-          1175.8,
-          820.2,
-          1305.4
-        ]
-      },
+          384.1,
+          1272.6,
+          537.8,
+          1352.2
+        ],
+        "mask_file": "masks/conf025_04_person.png",
+        "mask_pixels": 7910,
+        "background_in_box_percent": 36.2,
+        "reopened_mask_identical": true
+      }
+    ],
+    "reference_only_005_to_025": [
       {
         "id": 5,
-        "class": "dining table",
-        "score": 0.107,
+        "class": "chair",
+        "score": 0.2484,
         "box_xyxy": [
-          899.3,
-          1070.5,
-          1106.0,
-          1153.4
+          584.9,
+          823.1,
+          643.8,
+          929.1
         ]
       },
       {
         "id": 6,
-        "class": "chair",
-        "score": 0.088,
+        "class": "person",
+        "score": 0.2253,
         "box_xyxy": [
-          1093.1,
-          1071.0,
-          1199.5,
-          1239.3
+          480.7,
+          961.8,
+          795.6,
+          1236.5
         ]
       },
       {
         "id": 7,
-        "class": "chair",
-        "score": 0.0751,
+        "class": "person",
+        "score": 0.1376,
         "box_xyxy": [
-          644.9,
-          1074.9,
-          820.2,
-          1304.5
+          997.8,
+          969.5,
+          1033.8,
+          1069.0
         ]
       },
       {
         "id": 8,
         "class": "chair",
-        "score": 0.0734,
+        "score": 0.1365,
         "box_xyxy": [
-          80.2,
-          1244.8,
-          710.6,
-          1588.3
+          726.6,
+          829.3,
+          800.5,
+          945.5
         ]
       },
       {
         "id": 9,
-        "class": "chair",
-        "score": 0.0677,
+        "class": "potted plant",
+        "score": 0.1306,
         "box_xyxy": [
-          1157.2,
-          1072.9,
-          1199.4,
-          1195.1
+          670.0,
+          160.9,
+          876.0,
+          449.3
         ]
       },
       {
         "id": 10,
-        "class": "dining table",
-        "score": 0.0599,
+        "class": "chair",
+        "score": 0.1121,
         "box_xyxy": [
-          59.7,
-          1244.8,
-          710.8,
-          1575.1
+          808.2,
+          927.5,
+          944.3,
+          1006.9
         ]
       },
       {
         "id": 11,
-        "class": "potted plant",
-        "score": 0.0568,
+        "class": "dining table",
+        "score": 0.0811,
         "box_xyxy": [
-          616.9,
-          778.3,
-          942.9,
-          1270.0
+          577.4,
+          825.7,
+          801.1,
+          974.7
         ]
       },
       {
         "id": 12,
-        "class": "potted plant",
-        "score": 0.0511,
+        "class": "dining table",
+        "score": 0.0805,
         "box_xyxy": [
-          5.2,
-          0.0,
-          1115.2,
-          1550.8
+          1.8,
+          1004.5,
+          141.0,
+          1083.1
         ]
       },
       {
         "id": 13,
         "class": "chair",
-        "score": 0.0509,
+        "score": 0.0774,
         "box_xyxy": [
-          58.6,
-          883.3,
-          699.7,
-          1596.6
+          867.6,
+          841.5,
+          978.6,
+          922.0
+        ]
+      },
+      {
+        "id": 14,
+        "class": "chair",
+        "score": 0.0772,
+        "box_xyxy": [
+          572.8,
+          826.3,
+          800.7,
+          1008.0
+        ]
+      },
+      {
+        "id": 15,
+        "class": "person",
+        "score": 0.0747,
+        "box_xyxy": [
+          86.6,
+          891.1,
+          152.5,
+          1013.0
+        ]
+      },
+      {
+        "id": 16,
+        "class": "person",
+        "score": 0.0701,
+        "box_xyxy": [
+          481.1,
+          1091.3,
+          865.0,
+          1240.8
+        ]
+      },
+      {
+        "id": 17,
+        "class": "bench",
+        "score": 0.0682,
+        "box_xyxy": [
+          809.3,
+          924.8,
+          943.6,
+          1008.0
+        ]
+      },
+      {
+        "id": 18,
+        "class": "dining table",
+        "score": 0.0637,
+        "box_xyxy": [
+          569.3,
+          922.5,
+          772.0,
+          1006.4
+        ]
+      },
+      {
+        "id": 19,
+        "class": "person",
+        "score": 0.0545,
+        "box_xyxy": [
+          96.8,
+          891.0,
+          150.7,
+          965.5
+        ]
+      },
+      {
+        "id": 20,
+        "class": "bowl",
+        "score": 0.0504,
+        "box_xyxy": [
+          900.2,
+          1244.6,
+          980.6,
+          1294.1
         ]
       }
     ]

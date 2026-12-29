@@ -17,8 +17,7 @@ LOW = 0.05  # 놓친 대상을 찾아보는 참고용. 정식 결과에는 넣�
 INPUTS = {
     "bus.jpg": {"source": "ultralytics 패키지에 들어 있는 예제 사진(assets/bus.jpg)",
                 "sharing": "ultralytics 배포물(AGPL-3.0)에 포함된 공개 예제"},
-    "my-cat.jpg": {"source": "제출자가 직접 찍은 고양이 카페 사진. 1200x1600으로 줄이고 EXIF를 지웠으며, "
-                             "사람을 모두 모자이크한 사본",
+    "my-cat.jpg": {"source": "제출자가 직접 찍은 고양이 카페 사진. 제출자가 준 파일을 그대로 사용(1036x1353, EXIF 없음)",
                    "sharing": "이 과제의 제출·채점 용도. 그 밖의 재사용은 허락받지 않음"},
 }
 
@@ -29,8 +28,9 @@ FINDINGS = {
         ("missed_bus_front", "conf025_02_bus.png", (185, 540, 235, 690), "두 사람 사이로 보이는 버스 앞 아래쪽이 버스 마스크에서 빠짐"),
     ],
     "my-cat.jpg": [
-        ("missed_gray_cat", "conf025_00_cat.png", (785, 1410, 935, 1518), "매트 앞쪽의 회색·흰색 고양이를 찾지 못함"),
-        ("missed_back_cat", "conf025_00_cat.png", (1015, 1285, 1148, 1385), "매트 뒤쪽에 누운 고양이를 찾지 못함"),
+        ("cat_as_dog", "conf025_02_dog.png", (266, 594, 464, 887), "가운데 고양이를 분할 모델이 dog로 잘못 부름"),
+        ("gray_cat_as_person", "conf025_04_person.png", (384, 1273, 538, 1353), "아래쪽 회색 고양이를 분할 모델이 person으로 잘못 부름"),
+        ("missed_black_cat", "conf025_02_dog.png", (422, 1038, 464, 1145), "기둥 뒤 검은색·흰색 고양이를 찾지 못함"),
     ],
 }
 

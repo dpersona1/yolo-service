@@ -1,26 +1,38 @@
 [
   {
-    "note": "매트 앞쪽의 회색·흰색 고양이를 찾지 못함",
+    "note": "가운데 고양이를 분할 모델이 dog로 잘못 부름",
     "region_xyxy": [
-      785,
-      1410,
-      935,
-      1518
+      266,
+      594,
+      464,
+      887
     ],
-    "mask_file": "masks/conf025_00_cat.png",
-    "masked_percent_of_region": 0.0,
-    "image": "check_missed_gray_cat.jpg"
+    "mask_file": "masks/conf025_02_dog.png",
+    "masked_percent_of_region": 74.3,
+    "image": "check_cat_as_dog.jpg"
   },
   {
-    "note": "매트 뒤쪽에 누운 고양이를 찾지 못함",
+    "note": "아래쪽 회색 고양이를 분할 모델이 person으로 잘못 부름",
     "region_xyxy": [
-      1015,
-      1285,
-      1148,
-      1385
+      384,
+      1273,
+      538,
+      1353
     ],
-    "mask_file": "masks/conf025_00_cat.png",
+    "mask_file": "masks/conf025_04_person.png",
+    "masked_percent_of_region": 64.2,
+    "image": "check_gray_cat_as_person.jpg"
+  },
+  {
+    "note": "기둥 뒤 검은색·흰색 고양이를 찾지 못함",
+    "region_xyxy": [
+      422,
+      1038,
+      464,
+      1145
+    ],
+    "mask_file": "masks/conf025_02_dog.png",
     "masked_percent_of_region": 0.0,
-    "image": "check_missed_back_cat.jpg"
+    "image": "check_missed_black_cat.jpg"
   }
 ]
